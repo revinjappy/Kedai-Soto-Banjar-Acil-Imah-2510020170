@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Produk - Kedai Soto Banjar Acil Imah - 2510020170</title>
+
+    <meta name="description"
+        content="Daftar menu dan harga kuliner khas Kalimantan Selatan di Kedai Soto Banjar Acil Imah.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="header">
+        <div class="kontainer header-flex">
+
+            <div class="logo">
+                <h1>Kedai Soto Banjar Acil Imah</h1>
+                <p>Cita Rasa Kuliner Khas Kalimantan Selatan</p>
+            </div>
+
+            <button type="button" class="hamburger" id="hamburger" aria-label="Buka atau tutup menu">&#9776;</button>
+
+            <nav class="navbar">
+                <ul id="menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html" class="aktif">Produk</a></li>
+                    <li><a href="pesan.html">Pemesanan</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="kontainer bagian">
+
+        <h2 class="judul-bagian">Daftar Menu &amp; Harga</h2>
+
+        <p class="deskripsi">
+            Berbagai pilihan makanan khas Banjar dan menu favorit yang tersedia di
+            <strong>Kedai Soto Banjar Acil Imah</strong>.
+        </p>
+
+        <div class="form-group" style="max-width: 480px; margin: 0 auto 20px;">
+            <label for="cariMenu">Cari Menu</label>
+            <input type="text" id="cariMenu" placeholder="Ketik nama menu atau deskripsi, misal: Soto, Ketupat...">
+        </div>
+
+        <div class="table-container">
+            <table class="tabel-produk">
+                <caption>Daftar Menu dan Harga — Kedai Soto Banjar Acil Imah</caption>
+
+                <colgroup>
+                    <col class="col-kategori">
+                    <col class="col-no">
+                    <col class="col-gambar">
+                    <col class="col-nama">
+                    <col class="col-deskripsi">
+                    <col class="col-harga">
+                </colgroup>
+
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>No.</th>
+                        <th>Gambar</th>
+                        <th>Nama Produk</th>
+                        <th>Deskripsi</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Makanan Berkuah -->
+                    <tr>
+                        <td rowspan="3" class="kategori-sel">Makanan Berkuah</td>
+                        <td>1</td>
+                        <td><img src="img/soto-banjar.png" alt="Soto Banjar" class="foto-menu"></td>
+                        <td>Soto Banjar</td>
+                        <td class="keterangan">Soto khas Banjar dengan kuah rempah, ayam, dan pelengkap.</td>
+                        <td class="harga">Rp20.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td><img src="img/nasi-sop.jpg" alt="Nasi Sop" class="foto-menu"></td>
+                        <td>Nasi Sop</td>
+                        <td class="keterangan">Nasi putih dengan sop hangat dan aneka pelengkap.</td>
+                        <td class="harga">Rp20.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td><img src="img/lontong-sayur.png" alt="Lontong Sayur" class="foto-menu"></td>
+                        <td>Lontong Sayur</td>
+                        <td class="keterangan">Lontong dengan kuah santan sayur yang gurih.</td>
+                        <td class="harga">Rp15.000</td>
+                    </tr>
+
+                    <!-- Makanan Khas Banjar -->
+                    <tr>
+                        <td rowspan="3" class="kategori-sel">Makanan Khas Banjar</td>
+                        <td>4</td>
+                        <td><img src="img/ketupat-kandangan.png" alt="Ketupat Kandangan" class="foto-menu"></td>
+                        <td>Ketupat Kandangan</td>
+                        <td class="keterangan">Ketupat khas Kandangan dengan kuah santan dan ikan.</td>
+                        <td class="harga">Rp25.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td><img src="img/nasi-kuning-tumpeng.png" alt="Nasi Kuning" class="foto-menu"></td>
+                        <td>Nasi Kuning</td>
+                        <td class="keterangan">Nasi kuning dengan lauk dan pelengkap khas Banjar.</td>
+                        <td class="harga">Rp25.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td><img src="img/lontong-orari.png" alt="Lontong Orari" class="foto-menu"></td>
+                        <td>Lontong Orari</td>
+                        <td class="keterangan">Lontong khas Banjar dengan kuah santan dan masak habang.</td>
+                        <td class="harga">Rp20.000</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="6">Total 6 Produk</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="kontainer">
+
+            <h2>Kedai Soto Banjar Acil Imah</h2>
+
+            <p>
+                Alamat: Banjarmasin, Kalimantan Selatan
+            </p>
+
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/6285822939497"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    085822939497
+                </a>
+            </p>
+
+            <hr>
+
+            <p>Nama: Jappy Revin Susanto</p>
+            <p>NIM: 2510020170</p>
+
+            <p class="copyright">
+                &copy; 2026 Kedai Soto Banjar Acil Imah.
+                Semua Hak Dilindungi.
+            </p>
+
+        </div>
+    </footer>
+
+    <button type="button" id="btnKeAtas" class="btn-ke-atas" aria-label="Kembali ke atas">&#8593; Ke Atas</button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

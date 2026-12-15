@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pemesanan - Kedai Soto Banjar Acil Imah - 2510020170</title>
+
+    <meta name="description"
+        content="Formulir pemesanan menu kuliner khas Banjar di Kedai Soto Banjar Acil Imah.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="header">
+        <div class="kontainer header-flex">
+
+            <div class="logo">
+                <h1>Kedai Soto Banjar Acil Imah</h1>
+                <p>Cita Rasa Kuliner Khas Kalimantan Selatan</p>
+            </div>
+
+            <button type="button" class="hamburger" id="hamburger" aria-label="Buka atau tutup menu">&#9776;</button>
+
+            <nav class="navbar">
+                <ul id="menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html">Produk</a></li>
+                    <li><a href="pesan.html" class="aktif">Pemesanan</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="kontainer bagian">
+
+        <h2 class="judul-bagian">Formulir Pemesanan</h2>
+
+        <p class="deskripsi">
+            Silakan isi formulir berikut untuk melakukan pemesanan menu di
+            <strong>Kedai Soto Banjar Acil Imah</strong>. Setelah diklik kirim, ringkasan
+            pesanan akan tampil dan dapat dilanjutkan ke WhatsApp.
+        </p>
+
+        <form id="formPesan" class="form-pesan" action="#" method="post">
+
+            <fieldset>
+                <legend>Data Pemesan</legend>
+
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama"
+                        placeholder="Contoh: Jappy Revin Susanto"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="contoh@email.com"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="wa">Nomor WhatsApp</label>
+                    <input type="tel" id="wa" name="wa"
+                        placeholder="08xxxxxxxxxx"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat Pengiriman</label>
+                    <textarea id="alamat" name="alamat"
+                        placeholder="Masukkan alamat lengkap di Banjarmasin"
+                        required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detail Pesanan</legend>
+
+                <div class="form-group">
+                    <label for="produk">Pilih Menu</label>
+                    <select id="produk" name="produk" required>
+                        <option value="20000" data-nama="Soto Banjar">Soto Banjar - Rp20.000</option>
+                        <option value="20000" data-nama="Nasi Sop">Nasi Sop - Rp20.000</option>
+                        <option value="15000" data-nama="Lontong Sayur">Lontong Sayur - Rp15.000</option>
+                        <option value="25000" data-nama="Ketupat Kandangan">Ketupat Kandangan - Rp25.000</option>
+                        <option value="25000" data-nama="Nasi Kuning">Nasi Kuning - Rp25.000</option>
+                        <option value="20000" data-nama="Lontong Orari">Lontong Orari - Rp20.000</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="jumlah">Jumlah Pesanan</label>
+                    <input type="number" id="jumlah" name="jumlah"
+                        min="1" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Pemesanan</label>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Metode Pembayaran</label>
+
+                    <div class="pilihan">
+                        <input type="radio" id="tunai"
+                            name="pembayaran" value="Tunai / Bayar di Tempat (COD)" checked required>
+                        <label for="tunai">Tunai / Bayar di Tempat (COD)</label>
+                    </div>
+
+                    <div class="pilihan">
+                        <input type="radio" id="transfer"
+                            name="pembayaran" value="Transfer Bank">
+                        <label for="transfer">Transfer Bank</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">Catatan Tambahan</label>
+                    <textarea id="catatan" name="catatan"
+                        placeholder="Contoh: tidak pedas, sambal dipisah"></textarea>
+                </div>
+
+                <div class="pilihan">
+                    <input type="checkbox" id="persetujuan"
+                        name="persetujuan" value="setuju" required>
+                    <label for="persetujuan">
+                        Saya menyetujui detail pemesanan ini.
+                    </label>
+                </div>
+            </fieldset>
+
+            <div id="rincianBiaya" class="rincian-biaya">
+                Subtotal: Rp20.000<br>
+                Ongkir: Rp10.000
+            </div>
+
+            <p class="total">Total Bayar: <span id="total">Rp30.000</span></p>
+            <p id="pesanError" class="error"></p>
+
+            <div class="aksi-form">
+                <button type="submit" class="tombol-kirim">Kirim Pesanan</button>
+                <button type="reset" class="tombol-reset">Ulangi</button>
+            </div>
+
+        </form>
+
+        <div id="ringkasan" class="ringkasan"></div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="kontainer">
+
+            <h2>Kedai Soto Banjar Acil Imah</h2>
+
+            <p>
+                Alamat: Banjarmasin, Kalimantan Selatan
+            </p>
+
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/6285822939497"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    085822939497
+                </a>
+            </p>
+
+            <hr>
+
+            <p>Nama: Jappy Revin Susanto</p>
+            <p>NIM: 2510020170</p>
+
+            <p class="copyright">
+                &copy; 2026 Kedai Soto Banjar Acil Imah.
+                Semua Hak Dilindungi.
+            </p>
+
+        </div>
+    </footer>
+
+    <button type="button" id="btnKeAtas" class="btn-ke-atas" aria-label="Kembali ke atas">&#8593; Ke Atas</button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontak - Kedai Soto Banjar Acil Imah - 2510020170</title>
+
+    <meta name="description"
+        content="Informasi lokasi cabang Banjarmasin, Banjarbaru, dan Barabai serta formulir kritik dan saran Kedai Soto Banjar Acil Imah.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="header">
+        <div class="kontainer header-flex">
+
+            <div class="logo">
+                <h1>Kedai Soto Banjar Acil Imah</h1>
+                <p>Cita Rasa Kuliner Khas Kalimantan Selatan</p>
+            </div>
+
+            <button type="button" class="hamburger" id="hamburger" aria-label="Buka atau tutup menu">&#9776;</button>
+
+            <nav class="navbar">
+                <ul id="menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html">Produk</a></li>
+                    <li><a href="pesan.html">Pemesanan</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html" class="aktif">Kontak</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="kontainer bagian">
+
+        <h2 class="judul-bagian">Kontak Kami</h2>
+
+        <p class="deskripsi">
+            Hubungi <strong>Kedai Soto Banjar Acil Imah</strong> di cabang
+            Banjarmasin, Banjarbaru, atau Barabai, maupun sampaikan kritik dan
+            saran untuk meningkatkan pelayanan kami.
+        </p>
+
+        <!-- LOKASI CABANG -->
+        <section class="kotak-info">
+            <h3>Lokasi Cabang</h3>
+
+            <div class="table-container">
+                <table class="tabel-produk">
+                    <caption>Daftar Lokasi Cabang Kedai Soto Banjar Acil Imah</caption>
+
+                    <thead>
+                        <tr>
+                            <th>Nama Cabang</th>
+                            <th>Alamat</th>
+                            <th>Jam Buka</th>
+                            <th>Telepon</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Cabang Banjarmasin</td>
+                            <td>Jl. A. Yani Km 4, Banjarmasin</td>
+                            <td>09.00 - 21.00 WITA</td>
+                            <td>085822939497</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cabang Banjarbaru</td>
+                            <td>Jl. A. Yani Km 33, Banjarbaru</td>
+                            <td>09.00 - 21.00 WITA</td>
+                            <td>085822939497</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cabang Barabai</td>
+                            <td>Jl. Murakata, Barabai</td>
+                            <td>09.00 - 21.00 WITA</td>
+                            <td>085822939497</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Layanan makan di tempat dan pemesanan tersedia di cabang Banjarmasin, Banjarbaru, dan Barabai</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- FORMULIR KRITIK DAN SARAN -->
+        <section class="kotak-info">
+            <h3>Kritik dan Saran</h3>
+
+            <p class="deskripsi">
+                Kami menerima masukan dari pelanggan untuk meningkatkan
+                kualitas makanan dan pelayanan.
+            </p>
+
+            <form id="formKritikSaran" class="form-pesan" action="#" method="post">
+
+                <fieldset>
+                    <legend>Data Pelanggan</legend>
+
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama"
+                            placeholder="Masukkan nama lengkap"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Alamat Email</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="contoh@email.com"
+                            required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Masukan Pelanggan</legend>
+
+                    <div class="form-group">
+                        <label for="kategori">Kategori</label>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Kualitas Makanan">Kualitas Makanan</option>
+                            <option value="Pelayanan">Pelayanan</option>
+                            <option value="Harga">Harga</option>
+                            <option value="Kenyamanan Tempat">Kenyamanan Tempat</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Penilaian (1-5)</label>
+
+                        <div class="pilihan">
+                            <input type="radio" id="nilai1" name="penilaian" value="1" required>
+                            <label for="nilai1">1 - Sangat Kurang</label>
+                        </div>
+
+                        <div class="pilihan">
+                            <input type="radio" id="nilai2" name="penilaian" value="2">
+                            <label for="nilai2">2 - Kurang</label>
+                        </div>
+
+                        <div class="pilihan">
+                            <input type="radio" id="nilai3" name="penilaian" value="3">
+                            <label for="nilai3">3 - Cukup</label>
+                        </div>
+
+                        <div class="pilihan">
+                            <input type="radio" id="nilai4" name="penilaian" value="4">
+                            <label for="nilai4">4 - Baik</label>
+                        </div>
+
+                        <div class="pilihan">
+                            <input type="radio" id="nilai5" name="penilaian" value="5">
+                            <label for="nilai5">5 - Sangat Baik</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="saran">Saran</label>
+                        <textarea id="saran" name="saran"
+                            placeholder="Tuliskan kritik dan saran Anda..."
+                            required></textarea>
+                    </div>
+
+                    <div class="pilihan">
+                        <input type="checkbox" id="persetujuan" name="persetujuan" value="setuju" required>
+                        <label for="persetujuan">
+                            Saya menyetujui untuk dihubungi kembali terkait masukan ini.
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="aksi-form">
+                    <button type="submit" class="tombol-kirim">Kirim Masukan</button>
+                    <button type="reset" class="tombol-reset">Ulangi</button>
+                </div>
+
+            </form>
+
+            <div id="kotakKonfirmasi" style="display: none; margin-top: 20px; padding: 16px; border-left: 5px solid #2e7d32; background-color: #e8f5e9; border-radius: 8px;">
+                <p id="judulKonfirmasi" style="font-weight: bold; margin-bottom: 6px; color: #1b5e20;"></p>
+                <p id="detailKonfirmasi" style="margin-bottom: 12px;"></p>
+                <a id="linkWA" href="#" target="_blank" rel="noopener noreferrer" class="tombol-kirim" style="display: inline-block; text-decoration: none;">
+                    Kirim ke WhatsApp
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="kontainer">
+
+            <h2>Kedai Soto Banjar Acil Imah</h2>
+
+            <p>
+                Alamat: Banjarmasin, Kalimantan Selatan
+            </p>
+
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/6285822939497"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    085822939497
+                </a>
+            </p>
+
+            <hr>
+
+            <p>Nama: Jappy Revin Susanto</p>
+            <p>NIM: 2510020170</p>
+
+            <p class="copyright">
+                &copy; 2026 Kedai Soto Banjar Acil Imah.
+                Semua Hak Dilindungi.
+            </p>
+
+        </div>
+    </footer>
+
+    <button type="button" id="btnKeAtas" class="btn-ke-atas" aria-label="Kembali ke atas">&#8593; Ke Atas</button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
